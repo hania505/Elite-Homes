@@ -1,0 +1,497 @@
+/* *** GLOBAL STYLES *** */
+:root {
+  --main-color: #7f22fe;
+  --secondary-color: #9810fa;
+  --lavender: #ede9fe;
+  --medium-purple: #ddd6ff;
+  --gray: #9da4b2;
+  --dark-gray: #4a5565;
+  --light-gray: #d1d5dc;
+  --light-green: #dbfce7;
+  --green: #00a63e;
+  --orange: #fe9a00;
+  --light-yellow: #fef9c2;
+  --yellow: #d08700;
+  --blue: #4f39f6;
+  --light-blue: #e0e7ff;
+  --pink: #e60076;
+  --bg-light-gray: #f9fafb;
+  --fs-xs: 0.75rem;
+  --fs-s: 0.875rem;
+  --radius-1rem: 1rem;
+}
+html {
+  scroll-padding-top: 2rem;
+}
+*::selection {
+  background-color: #a684ff;
+  color: #fff;
+}
+body {
+  font-family: sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+.bg-purple-gradient {
+  background-image: linear-gradient(
+    to right,
+    var(--main-color),
+    var(--secondary-color)
+  );
+}
+.bg-lavender {
+  background-color: var(--lavender);
+}
+.bg-light-green {
+  background-color: var(--light-green);
+}
+.bg-light-gray {
+  background-color: var(--bg-light-gray);
+}
+.bg-purple {
+  background-color: var(--main-color);
+}
+.bg-secondary-color {
+  background-color: #ad46ff;
+}
+.bg-medium-purple {
+  background-color: var(--medium-purple);
+}
+.bg-yellow {
+  background-color: var(--yellow);
+}
+.bg-light-yellow {
+  background-color: var(--light-yellow);
+}
+.bg-green {
+  background-color: var(--green);
+}
+.bg-orange {
+  background-color: var(--orange);
+}
+.bg-light-blue {
+  background-color: var(--light-blue);
+}
+.bg-blue {
+  background-color: var(--blue);
+}
+.border-gray {
+  border-color: var(--light-gray);
+}
+.border-light-gray {
+  border-color: #f6f3f4 !important;
+}
+.border-main {
+  border-color: var(--medium-purple) !important;
+}
+.text-dark-gray {
+  color: var(--dark-gray);
+}
+.text-gray {
+  color: var(--gray);
+}
+.text-light-gray {
+  color: var(--light-gray);
+}
+.text-main {
+  color: var(--main-color);
+}
+.text-secondary-color {
+  color: var(--secondary-color);
+}
+.text-green {
+  color: var(--green);
+}
+.text-blue {
+  color: var(--blue);
+}
+.text-yellow {
+  color: var(--yellow);
+}
+.text-pink {
+  color: var(--pink);
+}
+.fs-xs {
+  font-size: var(--fs-xs);
+}
+.fs-s {
+  font-size: var(--fs-s);
+}
+.w-fit {
+  width: fit-content;
+}
+.w-64px {
+  width: 64px;
+}
+.h-64px {
+  height: 64px;
+}
+.h-24rem {
+  height: 24rem;
+}
+.w-24rem {
+  width: 24rem;
+}
+.w-8rem {
+  width: 8rem;
+}
+.h-8rem {
+  height: 8rem;
+}
+.radius-1rem {
+  border-radius: var(--radius-1rem);
+}
+.radius-5 {
+  border-radius: 0.5rem !important;
+}
+.w-2rem {
+  width: 2rem;
+}
+.h-2rem {
+  height: 2rem;
+}
+.purple-hover:hover {
+  color: var(--main-color);
+}
+.purple-hover {
+  transition: color 200ms linear;
+}
+input::placeholder {
+  font-size: var(--fs-s);
+  color: var(--gray) !important;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--main-color) !important;
+  outline: 2px solid var(--main-color) !important;
+  box-shadow: none !important;
+  outline-offset: 2px !important;
+}
+button:focus {
+  box-shadow: none !important;
+}
+button {
+  transition: background-image 200ms linear;
+}
+.shadow {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.btn-gradient-hover:hover {
+  background-image: linear-gradient(to right, #7e22fed6, #9810fac2);
+}
+img {
+  object-fit: cover;
+  object-position: center;
+}
+h2 {
+  font-weight: 900 !important;
+}
+.h2-gradient {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  background-image: linear-gradient(
+    to right,
+    var(--main-color),
+    var(--secondary-color),
+    var(--orange)
+  );
+}
+.title p:first-child:before {
+  content: "";
+  width: 40%;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  left: -50%;
+  transform: translateX(10%);
+  background-image: linear-gradient(to left, var(--main-color), #fff);
+  border-top-left-radius: 50%;
+  border-bottom-left-radius: 50%;
+}
+.title p:first-child::after {
+  content: "";
+  width: 40%;
+  height: 2px;
+  position: absolute;
+  top: 50%;
+  right: -50%;
+  transform: translateX(-10%);
+  background-image: linear-gradient(to right, var(--main-color), #fff);
+  border-top-right-radius: 50%;
+  border-bottom-right-radius: 50%;
+}
+/* ?--------------- NAVBAR styles ---------------- */
+.nav-link:hover {
+  color: var(--main-color) !important;
+  background-color: var(--lavender);
+}
+.nav-link.active {
+  color: var(--main-color) !important;
+  font-weight: bold;
+}
+.navbar-toggler {
+  border: none;
+}
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+.navbar-toggler:hover i {
+  color: var(--main-color) !important;
+}
+.mega-menu {
+  max-height: 80vh;
+  overflow-y: auto !important;
+}
+/* ?--------------- Dropdown styles ---------------- */
+.featured-card:hover {
+  background-color: var(--lavender) !important;
+}
+.featured-card {
+  transition: background-color 200ms linear;
+}
+.locations div div {
+  background-position: center;
+  background-size: cover;
+}
+.location1 {
+  background-image: url("../images/new-york.jpeg");
+}
+.location2 {
+  background-image: url("../images/los-angeles.jpeg");
+}
+.location3 {
+  background-image: url("../images/miami.jpeg");
+}
+.overlay {
+  background: linear-gradient(to right, #4d179a, #59168b);
+  opacity: 0.5;
+  transition: opacity 200ms linear;
+  z-index: 1;
+}
+.locations > div:hover .overlay {
+  opacity: 0.7;
+}
+.locations p {
+  z-index: 2;
+}
+.resource .fa-arrow-right {
+  transition: transform 200ms linear;
+}
+.resource:hover .fa-arrow-right {
+  transform: translateX(5px);
+}
+.resource:hover h3 {
+  color: var(--main-color);
+}
+.resource.green-hover:hover h3 {
+  color: var(--green);
+}
+/* ?--------------- HOME section styles ---------------- */
+.home {
+  background-image:
+    linear-gradient(to right, #4d179acc, #59168bcc),
+    url("../images/hero-bg-img.png");
+  background-attachment: fixed;
+  background-position: center;
+  background-size: cover;
+}
+.home .container {
+  max-width: 55rem;
+}
+.home p,
+.title p {
+  max-width: 45rem;
+}
+/* ?-------- FEATURED PROPERTIES section styles --------- */
+
+.fa-heart {
+  transition: color 100ms linear;
+}
+span:hover .fa-heart {
+  color: #fb2c36 !important;
+}
+.bg-light.bg-opacity-75 {
+  background-color: rgb(255, 255, 255, 0.75) !important;
+}
+.bg-secondary.bg-opacity-50 {
+  background-color: rgb(0, 0, 0, 0.5) !important;
+}
+.purple-badge {
+  transition: background-color 100ms linear;
+}
+.purple-badge:hover {
+  background-color: var(--medium-purple);
+}
+.featured-properties span {
+  z-index: 1;
+}
+.featured-properties .card:hover .card-img {
+  transform: scale(1.1);
+}
+.featured-properties .card-img {
+  transition: transform 200ms linear;
+}
+/* ?--------------- OUR SERVICES section styles ---------------- */
+
+.nav-tabs a {
+  padding: 10px 20px !important;
+}
+.nav-tabs .nav-link::before {
+  display: none;
+  width: 100%;
+}
+.nav-tabs .nav-link:hover {
+  background-color: transparent !important;
+}
+.nav-tabs .nav-link:hover::before,
+.nav-tabs .nav-link.active::before {
+  display: block !important;
+}
+.nav-tabs .nav-link:hover::before {
+  background-color: var(--medium-purple);
+}
+.nav-tabs .active:hover,
+.nav-tabs .active {
+  background-color: #f5f3ff !important;
+}
+.our-services .badge-1 {
+  transform: translate(-5%, 10%);
+}
+.our-services .badge-2 {
+  transform: translate(5%, 10%);
+}
+.tab-pane:nth-child(1) button:hover,
+.tab-pane:nth-child(3) button:hover {
+  background-color: #651bcd !important;
+}
+.tab-pane:nth-child(2) button:hover {
+  background-color: #008631 !important;
+}
+.tab-pane:nth-child(4) button:hover {
+  background-color: #a65f00 !important;
+}
+/* ?--------------- TESTIMONIALS section styles ---------------- */
+.testimonials,
+.footer {
+  background-image: linear-gradient(to right, #4d179a, #59168b);
+}
+.testimonials .title p:first-child:before {
+  background-image: linear-gradient(to right, transparent, var(--orange));
+}
+.testimonials .title p:first-child:after {
+  background-image: linear-gradient(to left, #ed6bff, var(--orange));
+}
+
+.carousel-indicators {
+  bottom: -5%;
+}
+.carousel-item {
+  min-height: 35rem;
+}
+.carousel-indicators button {
+  width: 0.75rem !important;
+  height: 0.75rem !important;
+  border-radius: 50%;
+}
+/* ?--------------- FAQ section styles ---------------- */
+.faq .title h2 {
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-fill-color: transparent;
+  background-image: linear-gradient(
+    to right,
+    var(--main-color),
+    var(--secondary-color)
+  );
+}
+.accordion-button:not(.collapsed) {
+  background-color: #fff !important;
+}
+.accordion-item:first-of-type {
+  border-top-left-radius: 1rem !important;
+  border-top-right-radius: 1rem !important;
+}
+.accordion-item:last-of-type {
+  border-bottom-left-radius: 1rem !important;
+  border-bottom-right-radius: 1rem !important;
+}
+.accordion-button:hover {
+  background-color: var(--bg-light-gray) !important;
+}
+.faq .container {
+  max-width: 55rem;
+}
+/* ? ------------ CONTACT section styles */
+.contact .icon-2 {
+  background-image: linear-gradient(
+    to bottom right,
+    #ad46ff,
+    var(--secondary-color)
+  );
+}
+.contact .icon-3 {
+  background-image: linear-gradient(to bottom right, #ed6bff, var(--orange));
+}
+.contact .icon-4 {
+  background-image: linear-gradient(to bottom right, #615fff, #4f39f6);
+}
+.contact .card {
+  transition:
+    transform 200ms linear,
+    border-color 200ms linear;
+}
+.contact .card:hover {
+  transform: translateY(-5%);
+}
+.contact .card div:has(i) {
+  transition: transform 200ms linear;
+}
+.contact .card:hover div:has(i) {
+  transform: scale(1.05);
+}
+.contact .row > div:nth-child(1) .card:hover {
+  border-color: #7f22fe55 !important;
+}
+.contact .row > div:nth-child(2) .card:hover {
+  border-color: #9810fa55 !important;
+}
+.contact .row > div:nth-child(3) .card:hover {
+  border-color: #ed6bff55 !important;
+}
+.contact .row > div:nth-child(4) .card:hover {
+  border-color: #615fff55 !important;
+}
+.contact form button {
+  transition: transform 200ms linear;
+}
+.contact form button:hover {
+  transform: translateY(-5%);
+}
+.contact-icons div {
+  width: 3rem;
+  height: 3rem;
+  transition:
+    transform 200ms linear,
+    background-color 200ms linear;
+}
+.contact .contact-icons div:hover {
+  transform: scale(1.1);
+  background-color: #b55afc;
+}
+/* ? ---------- FOOTER ------------ */
+.footer .contact-icons div:hover {
+  transform: scale(1.1);
+  background-color: var(--main-color);
+}
+.footer .contact-icons div {
+  background-color: #b65afc34;
+}
+*,*::before, *::after{
+  /* border: 1px solid red; */
+}

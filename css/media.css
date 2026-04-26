@@ -1,0 +1,118 @@
+@media (min-width: 576px){
+  .carousel-item {
+    min-height: 31rem;
+  }
+    .carousel-indicators {
+    bottom: -8%;
+  }
+  blockquote {
+    font-size: 1.25rem !important;
+  }
+}
+@media (min-width: 768px) {
+  .carousel-item {
+    min-height: 29rem;
+  }
+  .carousel-indicators {
+    bottom: 15%;
+  }
+}
+@media (min-width: 992px) {
+  .nav-item {
+    width: fit-content;
+  }
+  .nav-link:hover::before,
+  .nav-link.active::before {
+    width: 100%;
+  }
+  .nav-link {
+    position: relative;
+    padding: 0 !important;
+    margin-inline: 0.5rem;
+  }
+  .nav-link:hover {
+    background-color: transparent !important;
+  }
+  .nav-link::before {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: var(--main-color);
+    transition: width 200ms linear;
+  }
+  .mega-menu .row > div {
+    background: none;
+  }
+  .featured-card:hover {
+    background-color: var(--bg-light-gray) !important;
+  }
+  .resource span {
+    display: flex !important;
+    align-items: center !important;
+  }
+  .navbar .fs-s {
+    font-size: 1rem;
+  }
+  .navbar .fs-xs {
+    font-size: 0.9rem;
+  }
+  h2 {
+    font-size: 3rem !important;
+  }
+  .decorative-circle,
+  .decorative-hollow-circle,
+  .bottom-circle,
+  .bottom-hollow-circle {
+    display: block !important;
+  }
+  .decorative-circle {
+    top: 0;
+    right: 0;
+    transform: translate(50%, -50%);
+  }
+  .decorative-hollow-circle {
+    top: 0;
+    right: 0;
+    transform: translate(-40%, 40%);
+  }
+  .bottom-circle {
+    bottom: 0;
+    left: 0;
+    transform: translate(-50%, 50%);
+  }
+  .bottom-hollow-circle {
+    bottom: 1%;
+    left: 1%;
+    width: 5rem;
+    height: 5rem;
+    transform: translate(100%, -100%);
+  }
+  .carousel-inner {
+    width: 75% !important;
+  }
+  .carousel-control-prev {
+    top: 40%;
+    bottom: 55%;
+    transform: translateY(-100%);
+    left: 5%;
+    background-color: rgba(255, 255, 255, 0.5);
+    display: flex !important;
+  }
+  .carousel-control-next {
+    top: 40%;
+    bottom: 55%;
+    right: 5%;
+    transform: translateY(-100%);
+    background-color: rgba(255, 255, 255, 0.5);
+    display: flex !important;
+  }
+  .carousel-item {
+    min-height: 27rem;
+  }
+  .carousel-indicators {
+    bottom: 5%;
+  }
+}
